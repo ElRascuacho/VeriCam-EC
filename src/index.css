@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: 'Chakra Petch', 'Space Grotesk', system-ui, sans-serif;
+  --font-sans: 'Space Grotesk', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    background-color: #090b10;
+    color: #f3f4f6;
+    font-family: var(--font-sans);
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+}
+
+/* SOC Obsidian Panel */
+.soc-panel {
+  background: rgba(17, 21, 30, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+.soc-well {
+  background: #0b0e14;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+/* CCTV Scanlines + Optional Night Filter */
+.cctv-scanlines {
+  background-image: repeating-linear-gradient(
+    0deg,
+    rgba(0, 0, 0, 0.14) 0px,
+    rgba(0, 0, 0, 0.14) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+}
+
+.cctv-night-filter {
+  filter: contrast(1.15) saturate(0.45) brightness(0.92);
+}
+
+/* Intrusion red border pulse */
+.intrusion-flash {
+  box-shadow: inset 0 0 54px rgba(239, 68, 68, 0.78);
+  animation: intrusionPulse 0.9s ease-in-out infinite alternate;
+}
+
+@keyframes intrusionPulse {
+  from {
+    box-shadow: inset 0 0 36px rgba(239, 68, 68, 0.55);
+  }
+  to {
+    box-shadow: inset 0 0 64px rgba(239, 68, 68, 0.88);
+  }
+}
+
+/* Verification Verdict Glows */
+.soc-glow-ok {
+  box-shadow:
+    0 0 28px rgba(16, 185, 129, 0.24),
+    inset 0 0 24px rgba(16, 185, 129, 0.1);
+}
+
+.soc-glow-err {
+  box-shadow:
+    0 0 30px rgba(239, 68, 68, 0.34),
+    inset 0 0 24px rgba(239, 68, 68, 0.14);
+}
+
+.soc-glow-amber {
+  box-shadow: 0 0 18px rgba(245, 158, 11, 0.28);
+}
+
+/* Subtle tactical grid background for audit flow */
+.soc-grid-bg {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Compact dark scrollbar */
+.soc-scroll::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.soc-scroll::-webkit-scrollbar-track {
+  background: rgba(9, 11, 16, 0.6);
+}
+
+.soc-scroll::-webkit-scrollbar-thumb {
+  background: rgba(156, 163, 175, 0.28);
+  border-radius: 9999px;
+}
+
+.soc-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(245, 158, 11, 0.5);
+}
+
+/* Tactical trapezoid tab shell */
+.soc-tab-shell {
+  clip-path: polygon(14px 0%, calc(100% - 14px) 0%, 100% 100%, 0% 100%);
+}
