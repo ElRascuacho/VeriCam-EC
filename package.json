@@ -10,6 +10,8 @@
     "typecheck": "tsc --noEmit",
     "assets:setup": "bun run scripts/fetch-assets.ts",
     "solana:setup": "bun run scripts/setup-solana.ts",
+    "solana:fund": "bun run scripts/fund-solana.ts",
+    "seed:alerts": "bun run scripts/seed-alerts.ts",
     "preflight": "bun run scripts/preflight.ts"
   },
   "dependencies": {
