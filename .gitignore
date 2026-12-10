@@ -1,0 +1,44 @@
+# Dependencias y artefactos de Bun / Vite
+node_modules/
+dist/
+dist-ssr/
+.bun/
+*.local
+
+# Variables de entorno y secretos (CRÍTICO: nunca versionar claves de Solana o Supabase)
+.env
+.env.*
+!.env.example
+*keypair*.json
+*.pem
+
+# Caché, herramientas locales e índices
+.codegraph/
+.turbo/
+.vite/
+coverage/
+supabase/.temp/
+supabase/.branches/
+
+# Assets binarios pesados regenerables vía `bun run assets:setup`
+/efficientdet_lite0.tflite
+public/models/
+public/wasm/
+public/cctv_demo.mp4
+
+# Logs
+logs/
+*.log
+bun-debug.log*
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
