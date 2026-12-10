@@ -235,8 +235,8 @@ export const CameraNodeCanvas = forwardRef<CameraNodeHandle, CameraNodeCanvasPro
         stopWebcam();
         setWebcamError(null);
         video.srcObject = null;
-        if (!video.src.endsWith('/cctv_demo.mp4')) {
-          video.src = '/cctv_demo.mp4';
+        if (!video.src.endsWith('/cctv_demo.mp4?v=2')) {
+          video.src = '/cctv_demo.mp4?v=2';
         }
         video.loop = true;
         video.muted = true;
